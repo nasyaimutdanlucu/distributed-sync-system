@@ -1,0 +1,19 @@
+aiohttp
+aioredis
+asyncio
+async-timeout
+pyyaml
+pytest
+pytest-asyncio
+locust
+matplotlib
+prometheus-client
+kafka-python
+python-dotenv
+pyzmq
+redis
+jinja2
+grpcio
+kubernetes
+
+uvloop; sys_platform != "win32"
